@@ -1,0 +1,6 @@
+streamlit
+pillow
+opencv-python-headless
+numpy
+streamlit-image-coordinates
+st-clickable-images
